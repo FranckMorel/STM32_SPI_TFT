@@ -86,3 +86,9 @@ spi.c       -> Register-level SPI1 driver
 tft.c       -> ST7735S display driver
 font.c      -> 8x16 bitmap font data
 timer.c     -> Delay / timing functions
+```
+Author
+
+Morel Tonfack
+
+GitHub: https://github.com/FranckMorel
