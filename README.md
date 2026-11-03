@@ -1,15 +1,6 @@
 # STM32 ST7735S TFT Display Driver
 
-Low-level TFT display driver for the ST7735S controller on STM32F401RE.
-
-This project was implemented from scratch using direct CMSIS register-level programming.  
-No STM32 HAL, CubeMX-generated drivers, Arduino libraries or external display libraries were used.
-
----
-
-## Overview
-
-This repository demonstrates bare-metal SPI communication, GPIO control, TFT initialization, color rendering and text output on an STM32 microcontroller.
+This project demonstrates low level driver development for SPI communication on the TFT ST7735S controller with functions for initialization, color rendering and text output on an stm32f4 microcontroller.
 
 ---
 
